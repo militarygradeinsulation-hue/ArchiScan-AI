@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ArchiScan AI</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+      @keyframes gradient-bg {
+        0% { background-position: 0% 50%; }
+        50% { background-position: 100% 50%; }
+        100% { background-position: 0% 50%; }
+      }
+      .animated-bg {
+        background: linear-gradient(-45deg, hsl(220 15% 8%), hsl(220 14% 12%), hsl(220 12% 16%), hsl(220 14% 10%));
+        background-size: 400% 400%;
+        animation: gradient-bg 15s ease infinite;
+        min-height: 100vh;
+      }
+    </style>
+  </head>
+  <body class="animated-bg text-foreground antialiased selection:bg-primary selection:text-primary-foreground">
+    <div id="root"></div>
+    <script type="module" src="/index.tsx"></script>
+  </body>
+</html>

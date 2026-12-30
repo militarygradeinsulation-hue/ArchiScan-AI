@@ -1,0 +1,5 @@
+{
+  "name": "ArchiScan AI",
+  "description": "Transform rough architectural scribbles into professional line drawings and photorealistic visualizations using Gemini 3 Pro.",
+  "requestFramePermissions": []
+}
